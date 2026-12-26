@@ -2,25 +2,43 @@
 
 Off-road driving for Windows, alone or online with one friend. Low range, diff locks, mud, rivers, rollovers, and winching each other out.
 
-![Low Gear](screenshot.png)
+![The Summit pickup climbing out of a river](screenshot.jpg)
 
 ## Download
 
-1. Get the zip from the [latest release](https://github.com/dasunsucharith/low-gear/releases/latest).
+1. Get `LowGear-...-windows.zip` from the [latest release](https://github.com/dasunsucharith/low-gear/releases/latest).
 2. Unzip the whole folder.
 3. Double-click `LowGear.exe`. There is nothing to install.
 
 Windows may show the name "Godot Engine": that is the engine the game runs on. A controller is recommended; the keyboard works too.
 
+**Updates:** the game tells you at the title screen when there is a new version and installs it if you say yes. Version 0.1.0 can't do this, so if you have it, download the latest one by hand.
+
 ## Drive with a friend
 
 Both players need the same version, shown under the title.
 
-- **Host:** Drive with a friend, Host a game, pick a map. Choose Allow when Windows asks about the network.
-- **Friend on the same network:** Drive with a friend, Join a game. The host appears in the list.
-- **Friend somewhere else:** the host opens the menu while driving, then Invite a friend, then "Allow friends over the internet", and sends the address it shows. The friend types it under Join a game.
-- **If the router refuses:** both install the same private network app, such as Tailscale or ZeroTier, and use the host's address from that app.
+1. **Host:** choose Drive with a friend, then Host a game, and pick a map. Choose Allow when Windows asks about the network.
+2. **Host:** while driving, open the menu, choose Invite a friend, then Get a game code. Send the code to your friend.
+3. **Friend:** choose Drive with a friend, then Join a game, and type the code.
+
+No router settings and no accounts are needed. Game codes go through Epic Online Services. On the same home network you don't need a code: the host appears in the list under Join a game.
+
+## In the game
+
+- **Two vehicles that drive differently:** the short, nimble Drover 90 and the long, strong Summit pickup, in several colours
+- **Valley Trail:** a 2.7 km loop with 19 sections, from rock gardens and bogs to a river crossing, plus a training ground
+- **Day, night and weather:** fog, rain and thunderstorms; a wet trail is slippery, and lights and wipers work by themselves
+- **Mud, water and dust** that stick to the vehicle and wash off in the river
+- **Gearbox:** automatic, manual, or manual with your own clutch
+- **Winch:** pull yourself out, or roll a friend back onto their wheels
+
+| Night | Rain |
+|---|---|
+| ![Driving at night](night.jpg) | ![Driving in the rain](rain.jpg) |
+
+If the game runs slowly, choose Low or Medium under Graphics in the menu.
 
 ## Credits
 
-Made with [Godot Engine](https://godotengine.org). All sounds are cut from public domain (CC0) recordings on freesound.org; the makers are listed in `Sound credits.txt` in the download.
+Made with [Godot Engine](https://godotengine.org) and [Blender](https://www.blender.org). The driver is a [MakeHuman](http://www.makehumancommunity.org) character (CC0). All sounds are cut from public domain (CC0) recordings on freesound.org; the makers are listed in `Sound credits.txt` in the download.
