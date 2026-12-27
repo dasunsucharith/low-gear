@@ -22,7 +22,9 @@ Both players need the same version, shown under the title.
 2. **Host:** while driving, open the menu, choose Invite a friend, then Get a game code. Send the code to your friend.
 3. **Friend:** choose Drive with a friend, then Join a game, and type the code.
 
-No router settings and no accounts are needed. Game codes go through Epic Online Services. On the same home network you don't need a code: the host appears in the list under Join a game.
+**With Discord:** if Discord is running while you host, open a chat with your friend, press the + beside the message box and choose to invite them to Low Gear. They press Join. Your friend must have started the game once with Discord running. You can switch this off under Drive with a friend.
+
+No router settings and no extra accounts are needed. Game codes go through Epic Online Services. On the same home network you don't need a code: the host appears in the list under Join a game.
 
 ## In the game
 
@@ -37,7 +39,11 @@ No router settings and no accounts are needed. Game codes go through Epic Online
 |---|---|
 | ![Driving at night](night.jpg) | ![Driving in the rain](rain.jpg) |
 
-If the game runs slowly, choose Low or Medium under Graphics in the menu.
+## On a weaker PC
+
+PCs with built-in graphics start on the Low setting by themselves. On an Intel UHD chip (Core i5-13420H), Low runs at about 60 frames a second by day at 1280x720, and about 35 in full-screen 1920x1080.
+
+When the PC is hot or busy, the game makes the picture simpler by itself. If it still runs slowly, choose Low under Graphics in the menu, then lower Sharpness.
 
 ## Credits
 
