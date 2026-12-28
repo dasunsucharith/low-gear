@@ -2,13 +2,15 @@
 
 Off-road driving for Windows, alone or online with up to seven friends. Low range, diff locks, mud, snow, rivers, rollovers, and winching each other out.
 
-![The Margay driving up a stream on the Rainforest Trail](rainforest.jpg)
+![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
-## New in 0.4.1
+## New in 0.4.2
 
-- **The Meridian is rebuilt:** taller and squarer, with a new front, a steel winch bumper, 35-inch tyres on bronze wheels and a loaded roof rack
-- **Shinier paint and windows** on every vehicle, and a new colour, Desert bronze
-- **Vehicles use 1.5 times as much fuel:** fill up at every pump and carry the spare
+- **The Warden and Margay have new bodies:** wide wheel arches, rounded sides and corners, wrap-around lamps and curved bumpers
+- **Clean shadows,** and paint that picks up the colours around it
+- **Sun glints** on chrome and varnish by day, on High graphics and above
+
+New in 0.4.1: a rebuilt Meridian, shinier paint and windows, a new colour, and vehicles that use 1.5 times as much fuel.
 
 New in 0.4.0: the 18 km Rainforest Trail, the Warden, Margay, Meridian and Hopper 3, mud that really holds you, and extreme weather.
 
