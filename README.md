@@ -4,11 +4,17 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
-## New in 0.4.2
+## New in 0.5.0
 
-- **The Warden and Margay have new bodies:** wide wheel arches, rounded sides and corners, wrap-around lamps and curved bumpers
-- **Clean shadows,** and paint that picks up the colours around it
-- **Sun glints** on chrome and varnish by day, on High graphics and above
+- **Snow cakes onto the vehicles** on the winter trail, melts over the warm bonnet and washes off in water
+- **Every vehicle leaves its own tread,** and pressed snow and wet ruts shine
+- **Rivers and lakes mirror the land,** on High graphics and above
+- **Film-like colours,** evening snow that glows, softer shadows and light motion blur you can switch off
+
+![Snow caked on the Meridian, and its tread in the snow](snowcake.jpg)
+![The Margay mirrored in the river](mirror.jpg)
+
+New in 0.4.2: new, rounder bodies for the Warden and Margay.
 
 New in 0.4.1: a rebuilt Meridian, shinier paint and windows, a new colour, and vehicles that use 1.5 times as much fuel.
 
