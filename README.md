@@ -4,13 +4,21 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.6.0
+
+- **Choose your character:** look at them in the studio, turn them round, then take the wheel. Friends see who you picked
+- **AlphaDSP joins the original driver,** with the red pixel A on the T-shirt
+
+Everyone playing together needs 0.6.0.
+
+![The character page](character.jpg)
+![AlphaDSP at the wheel of the Talus](character_talus.jpg)
+
 ## New in 0.5.2
 
 - **The Rim:** the Rainforest Trail ends at a viewpoint on the edge of the volcano: a crater lake with waterfalls on one side, the island and the sea on the other, and a parking place for all eight of you
 - **Arrival:** at the finish the camera flies over the view; any key skips it
 - **Smoother rainforest:** faster, with fewer stutters, and no more flickering scenery
-
-Everyone playing together needs 0.5.2.
 
 ![Parked at The Rim, above the crater lake](rim.jpg)
 ![Sunset at The Rim](rim_sunset.jpg)
