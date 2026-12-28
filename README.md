@@ -4,13 +4,13 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay driving up a stream on the Rainforest Trail](rainforest.jpg)
 
-## New in 0.4.0
+## New in 0.4.1
 
-- **An 18 km Rainforest Trail**, one way: from the sea through mangroves, a lost temple and deep mud to the rim of a volcano
-- **Four new vehicles:** the classic Warden and Margay, the modern Meridian, and the Hopper 3, a three-wheeled off-road taxi with handlebars
-- **Mud that really holds you:** use low range and both diff locks, or the winch
-- **Extreme weather** now and then
-- **Better mud, water and snow**, and tyres that flex and flatten with their pressure
+- **The Meridian is rebuilt:** taller and squarer, with a new front, a steel winch bumper, 35-inch tyres on bronze wheels and a loaded roof rack
+- **Shinier paint and windows** on every vehicle, and a new colour, Desert bronze
+- **Vehicles use 1.5 times as much fuel:** fill up at every pump and carry the spare
+
+New in 0.4.0: the 18 km Rainforest Trail, the Warden, Margay, Meridian and Hopper 3, mud that really holds you, and extreme weather.
 
 ## Download
 
@@ -36,7 +36,7 @@ Each one drives differently, and you can change its colour.
 | <img src="kringle.jpg" alt="Kringle" width="320"> | **Kringle** | A 1950s one-ton truck in its Christmas best. Pulls from very low revs; slow and thirsty. Petrol six, 2.7 t |
 | <img src="warden.jpg" alt="Warden" width="320"> | **Warden** | A big square classic on long soft springs that keep its wheels on the ground. Slow to stop. Diesel six, 2.25 t |
 | <img src="margay.jpg" alt="Margay" width="320"> | **Margay** | Each front wheel has its own spring: calm and quick on rough tracks, less reach over big steps. Petrol V6, 2.2 t |
-| <img src="meridian.jpg" alt="Meridian" width="320"> | **Meridian** | Modern, with eight gears and the most pull of all. Go easy on the pedal or it digs itself in. Hybrid, 2.48 t |
+| <img src="meridian.jpg" alt="Meridian" width="320"> | **Meridian** | Modern, on 35-inch tyres, with eight gears and the most pull of all. Go easy on the pedal or it digs itself in. Hybrid, 2.48 t |
 | <img src="hopper.jpg" alt="Hopper 3" width="320"> | **Hopper 3** | A three-wheeled taxi with handlebars. Tiny, and only the back wheels drive: brake before corners and keep the winch ready. One cylinder, 0.56 t with driver |
 
 ## In the game
