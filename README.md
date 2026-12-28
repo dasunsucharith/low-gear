@@ -2,16 +2,15 @@
 
 Off-road driving for Windows, alone or online with up to seven friends. Low range, diff locks, mud, snow, rivers, rollovers, and winching each other out.
 
-![The decorated Kringle on the winter trail at night](kringle_night.jpg)
+![The Margay driving up a stream on the Rainforest Trail](rainforest.jpg)
 
-## New: the Christmas update (0.3.0)
+## New in 0.4.0
 
-- **A 13 km winter trail:** a frozen lake, deep woods, a high pass, an icy river and blizzards, in 29 sections
-- **Three new vehicles:** the small Pika, the Talus rock crawler, and the Kringle with its tree, lights and antlers
-- **Saved checkpoints:** leave whenever you like, and Continue takes you back
-- **Fuel:** how you drive decides how much you use. Fill up at the camps, or pour in the spare fuel you carry
-- **Working mirrors**, and a different real horn in every vehicle
-- **Up to eight players**
+- **An 18 km Rainforest Trail**, one way: from the sea through mangroves, a lost temple and deep mud to the rim of a volcano
+- **Four new vehicles:** the classic Warden and Margay, the modern Meridian, and the Hopper 3, a three-wheeled off-road taxi with handlebars
+- **Mud that really holds you:** use low range and both diff locks, or the winch
+- **Extreme weather** now and then
+- **Better mud, water and snow**, and tyres that flex and flatten with their pressure
 
 ## Download
 
@@ -35,10 +34,15 @@ Each one drives differently, and you can change its colour.
 | <img src="pika.jpg" alt="Pika" width="320"> | **Pika** | Small and light, and skips over snow. Little torque, so keep the revs up. Petrol, 1.2 t |
 | <img src="talus.jpg" alt="Talus" width="320"> | **Talus** | A rock crawler on huge tyres that also steers its back wheels at a crawl. Nervous on ice. Petrol V6, 1.9 t |
 | <img src="kringle.jpg" alt="Kringle" width="320"> | **Kringle** | A 1950s one-ton truck in its Christmas best. Pulls from very low revs; slow and thirsty. Petrol six, 2.7 t |
+| <img src="warden.jpg" alt="Warden" width="320"> | **Warden** | A big square classic on long soft springs that keep its wheels on the ground. Slow to stop. Diesel six, 2.25 t |
+| <img src="margay.jpg" alt="Margay" width="320"> | **Margay** | Each front wheel has its own spring: calm and quick on rough tracks, less reach over big steps. Petrol V6, 2.2 t |
+| <img src="meridian.jpg" alt="Meridian" width="320"> | **Meridian** | Modern, with eight gears and the most pull of all. Go easy on the pedal or it digs itself in. Hybrid, 2.48 t |
+| <img src="hopper.jpg" alt="Hopper 3" width="320"> | **Hopper 3** | A three-wheeled taxi with handlebars. Tiny, and only the back wheels drive: brake before corners and keep the winch ready. One cylinder, 0.56 t with driver |
 
 ## In the game
 
-- **Two trails:** the 13 km winter trail and the 2.7 km Valley Trail, with rock gardens, bogs and a river crossing, plus a training ground
+- **Three trails:** the 18 km Rainforest Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
+- **Checkpoints and fuel:** Continue takes you back to your last checkpoint. Fill up at the camps, or pour in the spare fuel you carry
 - **Day, night and weather:** fog, rain, thunderstorms and snow; wet and icy ground is slippery, and lights and wipers work by themselves
 - **Mud, water and dust** that stick to the vehicle and wash off in the river
 - **Gearbox:** automatic, manual, or manual with your own clutch
@@ -47,6 +51,10 @@ Each one drives differently, and you can change its colour.
 | The frozen lake | Rain in the valley |
 |---|---|
 | ![The Drover on the frozen lake](lake.jpg) | ![Driving in the rain](rain.jpg) |
+
+| The lost temple | The Christmas truck at night |
+|---|---|
+| ![The Meridian in the temple ruins](temple.jpg) | ![The decorated Kringle on the winter trail](kringle_night.jpg) |
 
 ![The Summit pickup climbing out of a river](screenshot.jpg)
 
