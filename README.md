@@ -4,6 +4,14 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.5.1
+
+- **Share fuel:** out of fuel? Stop beside a friend and press P to fill up from their spare cans
+- **Yes or no first:** jumping to the next checkpoint, resetting and restarting now ask before they do it
+- **Fixed:** the Summit starts again in automatic after it stalls or runs dry
+
+Everyone playing together needs 0.5.1.
+
 ## New in 0.5.0
 
 - **Snow cakes onto the vehicles** on the winter trail, melts over the warm bonnet and washes off in water
