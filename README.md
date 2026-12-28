@@ -4,13 +4,16 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
-## New in 0.5.1
+## New in 0.5.2
 
-- **Share fuel:** out of fuel? Stop beside a friend and press P to fill up from their spare cans
-- **Yes or no first:** jumping to the next checkpoint, resetting and restarting now ask before they do it
-- **Fixed:** the Summit starts again in automatic after it stalls or runs dry
+- **The Rim:** the Rainforest Trail ends at a viewpoint on the edge of the volcano: a crater lake with waterfalls on one side, the island and the sea on the other, and a parking place for all eight of you
+- **Arrival:** at the finish the camera flies over the view; any key skips it
+- **Smoother rainforest:** faster, with fewer stutters, and no more flickering scenery
 
-Everyone playing together needs 0.5.1.
+Everyone playing together needs 0.5.2.
+
+![Parked at The Rim, above the crater lake](rim.jpg)
+![Sunset at The Rim](rim_sunset.jpg)
 
 ## New in 0.5.0
 
@@ -21,6 +24,8 @@ Everyone playing together needs 0.5.1.
 
 ![Snow caked on the Meridian, and its tread in the snow](snowcake.jpg)
 ![The Margay mirrored in the river](mirror.jpg)
+
+New in 0.5.1: share fuel with a friend, a yes or no question before a reset, and the Summit starts again after it stalls.
 
 New in 0.4.2: new, rounder bodies for the Warden and Margay.
 
