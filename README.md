@@ -4,12 +4,25 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.7.0
+
+- **The Sigiriya Trail:** 11 km of Sri Lanka, one way, on the real roads round the lion rock: jungle, bogs, red clay, elephants at the old tank, a drive under the cliff, and slick rock to the top of Pidurangala
+- **Sigiriya itself:** the rock, the lion's paws, the mirror wall and the ruined palace on the summit
+- **Photo mode:** hide the displays, move the camera freely and save the picture
+- **A new trail page** with a picture, the route and the climb of every trail, and **a name for every player**
+
+Everyone playing together needs 0.7.0.
+
+![The road up to Sigiriya](sigiriya.jpg)
+![Elephants in the tank](elephants.jpg)
+![Sigiriya from the top of Pidurangala](pidurangala.jpg)
+
+Some stretches are invented, and in real life the paths under the rock and up Pidurangala are for walkers only.
+
 ## New in 0.6.0
 
 - **Choose your character:** look at them in the studio, turn them round, then take the wheel. Friends see who you picked
 - **AlphaDSP joins the original driver,** with the red pixel A on the T-shirt
-
-Everyone playing together needs 0.6.0.
 
 ![The character page](character.jpg)
 ![AlphaDSP at the wheel of the Talus](character_talus.jpg)
@@ -70,7 +83,7 @@ Each one drives differently, and you can change its colour.
 
 ## In the game
 
-- **Three trails:** the 18 km Rainforest Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
+- **Four trails:** the 18 km Rainforest Trail, the 11 km Sigiriya Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
 - **Checkpoints and fuel:** Continue takes you back to your last checkpoint. Fill up at the camps, or pour in the spare fuel you carry
 - **Day, night and weather:** fog, rain, thunderstorms and snow; wet and icy ground is slippery, and lights and wipers work by themselves
 - **Mud, water and dust** that stick to the vehicle and wash off in the river
@@ -108,3 +121,5 @@ When the PC is hot or busy, the game makes the picture simpler by itself. If it 
 ## Credits
 
 Made with [Godot Engine](https://godotengine.org) and [Blender](https://www.blender.org). The driver is a [MakeHuman](http://www.makehumancommunity.org) character (CC0). All sounds are cut from public domain (CC0) recordings on freesound.org; the makers are listed in `Sound credits.txt` in the download.
+
+The Sigiriya Trail is made from map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/). Its heights were produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The full notice is in `Map credits.txt` in the download.
