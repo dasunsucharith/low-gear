@@ -4,6 +4,14 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.10.1
+
+- The gear lever is right again on every vehicle after you have tried the Jerboa or Kestrel E4
+- The winch rights an overturned Tusker or Bandit, and each winch pulls as hard as its label says
+- A steadier Tusker, and a Jerboa that holds itself back downhill in L
+
+It plays together with 0.10.0.
+
 ## New in 0.10.0
 
 - **Red Canyon Trail:** 15 km of red desert, the hardest trail yet: dunes, a slot canyon, quicksand, a shelf road, a rock staircase and bare fins of rock, up to a stone window over the desert
@@ -12,7 +20,7 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Better light:** sunbeams and reflections on wet ground
 - **Tusker and other vehicles tidied up**
 
-Everyone playing together needs 0.10.0.
+Everyone playing together needs 0.10.0 or 0.10.1.
 
 ![The Bandit on the fins of the Red Canyon Trail](canyon.jpg)
 
