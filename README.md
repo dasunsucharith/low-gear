@@ -1,8 +1,20 @@
 # Low Gear
 
-Off-road driving for Windows, alone or online with up to seven friends. Low range, diff locks, mud, snow, rivers, rollovers, and winching each other out.
+Off-road driving for Windows, alone or online with up to seven friends. Low range, diff locks, mud, snow, sand, rivers, rollovers, and winching each other out.
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
+
+## New in 0.10.0
+
+- **Red Canyon Trail:** 15 km of red desert, the hardest trail yet: dunes, a slot canyon, quicksand, a shelf road, a rock staircase and bare fins of rock, up to a stone window over the desert
+- **Camels, ibex and vultures** that live there, with real recorded voices
+- **Desert weather:** blowing sand, sandstorms, dust devils and heat haze
+- **Better light:** sunbeams and reflections on wet ground
+- **Tusker and other vehicles tidied up**
+
+Everyone playing together needs 0.10.0.
+
+![The Bandit on the fins of the Red Canyon Trail](canyon.jpg)
 
 ## New in 0.9.0
 
@@ -119,7 +131,7 @@ Each one drives differently, and you can change its colour.
 
 ## In the game
 
-- **Four trails:** the 18 km Rainforest Trail, the 11 km Sigiriya Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
+- **Five trails:** the 15 km Red Canyon Trail, the 18 km Rainforest Trail, the 11 km Sigiriya Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
 - **Checkpoints and fuel:** Continue takes you back to your last checkpoint. Fill up at the camps, or pour in the spare fuel you carry
 - **Day, night and weather:** fog, rain, thunderstorms and snow; wet and icy ground is slippery, and lights and wipers work by themselves
 - **Mud, water and dust** that stick to the vehicle and wash off in the river
@@ -150,7 +162,7 @@ No router settings and no extra accounts are needed. Game codes go through Epic 
 
 ## On a weaker PC
 
-PCs with built-in graphics start on the Low setting by themselves. On an Intel UHD chip (Core i5-13420H), Low ran the four trails at 50 to 58 frames a second at 1280x720, and the Valley Trail at 27 in 1920x1080, with the vehicle parked in daylight.
+PCs with built-in graphics start on the Low setting by themselves. On an Intel UHD chip (Core i5-13420H), Low ran the first four trails at 50 to 58 frames a second at 1280x720, and the Valley Trail at 27 in 1920x1080, with the vehicle parked in daylight.
 
 When the PC is hot or busy, the game makes the picture simpler by itself. If it still runs slowly, choose Low under Graphics in the menu, lower Sharpness, and turn off the mirrors.
 
