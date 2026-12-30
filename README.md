@@ -4,18 +4,26 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.8.0
+
+- **A new Sigiriya:** the lion rock is rebuilt from the ground up: overhanging ledges, streaks where the rain runs, the mirror wall and its stairs, the lion's paws, and the terraces, pool and ruined palace on the summit
+- **Real damage:** bodies dent where they are hit, and steering, axles, springs, brakes, radiator, engine, gearbox and tyres wear and break. Driving fast over rough ground wears them too
+- **Repair stations at every checkpoint,** next to the fuel
+- **Living elephants:** a herd of 13 that grazes, drinks, bathes and looks after its calves, with the voices of real elephants
+- **Black smoke** from the diesels, and **credits** in the menu
+
+Everyone playing together needs 0.8.0.
+
+![The road up to Sigiriya](sigiriya.jpg)
+![The lion's paws](lion.jpg)
+![An elephant and her calf bathing](elephants.jpg)
+![Battered, with a broken radiator, at a repair station](damage.jpg)
+
 ## New in 0.7.0
 
 - **The Sigiriya Trail:** 11 km of Sri Lanka, one way, on the real roads round the lion rock: jungle, bogs, red clay, elephants at the old tank, a drive under the cliff, and slick rock to the top of Pidurangala
-- **Sigiriya itself:** the rock, the lion's paws, the mirror wall and the ruined palace on the summit
 - **Photo mode:** hide the displays, move the camera freely and save the picture
 - **A new trail page** with a picture, the route and the climb of every trail, and **a name for every player**
-
-Everyone playing together needs 0.7.0.
-
-![The road up to Sigiriya](sigiriya.jpg)
-![Elephants in the tank](elephants.jpg)
-![Sigiriya from the top of Pidurangala](pidurangala.jpg)
 
 Some stretches are invented, and in real life the paths under the rock and up Pidurangala are for walkers only.
 
