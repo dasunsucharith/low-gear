@@ -4,6 +4,17 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.9.0
+
+- **Four new vehicles,** so there are 13 now: the Tusker army truck, the Jerboa buggy, the electric Kestrel E4 and the open Bandit, each with its own real engine or motor sounds
+- **Blockers on every trail:** 33 new kinds of fallen trees, boulders, log piles, rock steps, ice and ruined walls, to climb over or steer round
+- **Better ground:** new mud, dirt and clay, shining puddles and deeper tyre tracks
+- **Steady grass:** grass and flowers no longer grow and shrink beside the road
+
+Everyone playing together needs 0.9.0.
+
+![The Tusker army truck](tusker_front.jpg)
+
 ## New in 0.8.0
 
 - **A new Sigiriya:** the lion rock is rebuilt from the ground up: overhanging ledges, streaks where the rain runs, the mirror wall and its stairs, the lion's paws, and the terraces, pool and ruined palace on the summit
@@ -11,8 +22,6 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Repair stations at every checkpoint,** next to the fuel
 - **Living elephants:** a herd of 13 that grazes, drinks, bathes and looks after its calves, with the voices of real elephants
 - **Black smoke** from the diesels, and **credits** in the menu
-
-Everyone playing together needs 0.8.0.
 
 ![The road up to Sigiriya](sigiriya.jpg)
 ![The lion's paws](lion.jpg)
@@ -73,6 +82,21 @@ Windows may show the name "Godot Engine": that is the engine the game runs on. A
 
 **Updates:** the game tells you on the title page when there is a new version and installs it if you say yes. Version 0.1.0 can't do this, so if you have it, download the latest one by hand.
 
+## System requirements
+
+| | Minimum | Recommended |
+|---|---|---|
+| **Runs at** | About 50 frames a second on Low, 1280x720 | 60 or more on High, 1920x1080 |
+| **Windows** | Windows 10, 64-bit | Windows 10 or 11, 64-bit |
+| **Processor** | 4 cores, such as Core i5-8400 or Ryzen 5 2600 | 6 cores or more, such as Core i5-12400 or Ryzen 5 5600 |
+| **Memory** | 8 GB | 16 GB |
+| **Graphics** | Intel UHD of a 12th or 13th generation Core i5, GTX 1050 or RX 560 | RTX 2060, RX 6600 or RTX 5050 Laptop |
+| **Graphics memory** | 2 GB (built-in graphics share the main memory) | 6 GB |
+| **Free disk space** | 2 GB | 2 GB, on an SSD |
+| **Internet** | Only to play with friends | Stable broadband, above all for the host |
+
+Keyboard and mouse or a controller. Measured on an Intel UHD (Core i5-13420H) and an RTX 5050 Laptop, with one parked vehicle in daylight; driving, friends, rain and night take more. The other parts named are estimates.
+
 ## The vehicles
 
 Each one drives differently, and you can change its colour.
@@ -88,6 +112,10 @@ Each one drives differently, and you can change its colour.
 | <img src="margay.jpg" alt="Margay" width="320"> | **Margay** | Each front wheel has its own spring: calm and quick on rough tracks, less reach over big steps. Petrol V6, 2.2 t |
 | <img src="meridian.jpg" alt="Meridian" width="320"> | **Meridian** | Modern, on 35-inch tyres, with eight gears and the most pull of all. Go easy on the pedal or it digs itself in. Hybrid, 2.48 t |
 | <img src="hopper.jpg" alt="Hopper 3" width="320"> | **Hopper 3** | A three-wheeled taxi with handlebars. Tiny, and only the back wheels drive: brake before corners and keep the winch ready. One cylinder, 0.56 t with driver |
+| <img src="tusker.jpg" alt="Tusker" width="320"> | **Tusker** | An army truck on portal axles: it stands tallest and its frame twists over big steps. Slow, with air brakes. Diesel six |
+| <img src="jerboa.jpg" alt="Jerboa" width="320"> | **Jerboa** | A light buggy with a belt instead of gears and very long, soft springs. The fastest over bumps. Petrol, 0.9 t |
+| <img src="kestrel.jpg" alt="Kestrel E4" width="320"> | **Kestrel E4** | An electric pickup with a motor at every wheel, full pull from standstill and hardly a sound. Rises on air springs; charges at the stations. 3.2 t |
+| <img src="bandit.jpg" alt="Bandit" width="320"> | **Bandit** | A short, open 4x4 without doors. Unhook its front roll bar on rocks and the wheels reach further. Petrol V6, 2.0 t |
 
 ## In the game
 
@@ -122,7 +150,7 @@ No router settings and no extra accounts are needed. Game codes go through Epic 
 
 ## On a weaker PC
 
-PCs with built-in graphics start on the Low setting by themselves. On an Intel UHD chip (Core i5-13420H), Low ran the Valley Trail at about 60 frames a second by day at 1280x720, and about 35 in full-screen 1920x1080, measured without the new mirrors.
+PCs with built-in graphics start on the Low setting by themselves. On an Intel UHD chip (Core i5-13420H), Low ran the four trails at 50 to 58 frames a second at 1280x720, and the Valley Trail at 27 in 1920x1080, with the vehicle parked in daylight.
 
 When the PC is hot or busy, the game makes the picture simpler by itself. If it still runs slowly, choose Low under Graphics in the menu, lower Sharpness, and turn off the mirrors.
 
