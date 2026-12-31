@@ -4,13 +4,24 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.11.0
+
+- **Jobs on every trail:** carry crates and medicine, give somebody a lift, photograph the elephants, tow broken vehicles to help. 23 jobs, alone or together
+- **34 badges and a logbook,** with a badge for each vehicle
+- **Difficulty from 1 to 10** for every trail
+- **Traction boards, a jack and a kinetic rope** for when you are really stuck
+- **Coming next:** a page in the menu that shows what we are working on
+
+Everyone playing together needs 0.11.0.
+
+![A camp beside the Sigiriya Trail](camp.jpg)
+![Traction boards under the Drover](boards.jpg)
+
 ## New in 0.10.1
 
 - The gear lever is right again on every vehicle after you have tried the Jerboa or Kestrel E4
 - The winch rights an overturned Tusker or Bandit, and each winch pulls as hard as its label says
 - A steadier Tusker, and a Jerboa that holds itself back downhill in L
-
-It plays together with 0.10.0.
 
 ## New in 0.10.0
 
@@ -19,8 +30,6 @@ It plays together with 0.10.0.
 - **Desert weather:** blowing sand, sandstorms, dust devils and heat haze
 - **Better light:** sunbeams and reflections on wet ground
 - **Tusker and other vehicles tidied up**
-
-Everyone playing together needs 0.10.0 or 0.10.1.
 
 ![The Bandit on the fins of the Red Canyon Trail](canyon.jpg)
 
@@ -59,7 +68,7 @@ Some stretches are invented, and in real life the paths under the rock and up Pi
 ## New in 0.6.0
 
 - **Choose your character:** look at them in the studio, turn them round, then take the wheel. Friends see who you picked
-- **AlphaDSP joins the original driver,** with the red pixel A on the T-shirt
+- **AlphaDSP joins the original driver,** with the red pixel A on the T-shirt. Since 0.11.0 this one belongs to the maker of the game
 
 ![The character page](character.jpg)
 ![AlphaDSP at the wheel of the Talus](character_talus.jpg)
@@ -144,7 +153,8 @@ Each one drives differently, and you can change its colour.
 - **Day, night and weather:** fog, rain, thunderstorms and snow; wet and icy ground is slippery, and lights and wipers work by themselves
 - **Mud, water and dust** that stick to the vehicle and wash off in the river
 - **Gearbox:** automatic, manual, or manual with your own clutch
-- **Winch:** pull yourself out, or roll a friend back onto their wheels
+- **Winch, boards, jack and kinetic rope:** pull yourself or a friend out, or roll them back onto their wheels
+- **Jobs and badges:** people along the trails need a hand, and the logbook remembers what you did
 
 | The frozen lake | Rain in the valley |
 |---|---|
