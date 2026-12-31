@@ -12,7 +12,9 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Traction boards, a jack and a kinetic rope** for when you are really stuck
 - **Coming next:** a page in the menu that shows what we are working on
 
-Everyone playing together needs 0.11.0.
+Everyone playing together needs 0.11.0 or 0.11.1.
+
+New in 0.11.1: menu pages scroll when they are taller than the window.
 
 ![A camp beside the Sigiriya Trail](camp.jpg)
 ![Traction boards under the Drover](boards.jpg)
