@@ -12,7 +12,9 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Traction boards, a jack and a kinetic rope** for when you are really stuck
 - **Coming next:** a page in the menu that shows what we are working on
 
-Everyone playing together needs 0.11.0 or 0.11.1.
+Everyone playing together needs 0.11.0, 0.11.1 or 0.11.2.
+
+New in 0.11.2: controllers that Windows shows as a plain "Gamepad" have their buttons in the right places, *Set up controller* teaches the game any other one, and the Controls page is easier to follow.
 
 New in 0.11.1: menu pages scroll when they are taller than the window.
 
