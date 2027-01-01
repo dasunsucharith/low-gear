@@ -4,11 +4,15 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.13.3
+
+**The game runs faster on every trail.** On an RTX 5050 Laptop with High graphics the Red Canyon Trail gained about half, and the other trails roughly 5 to 20 percent. On a first drive the game now finds the graphics setting that suits your PC.
+
+If Graphics says "Your own", pick High or Very high there to get the full gain. 0.13.3 can play together with 0.13.2.
+
 ## New in 0.13.2
 
 The **Red Canyon Trail** is cleaned up and rebuilt: nothing floats any more, the sandstone, sand and sky look far better, there are rock towers, balanced rocks and three more arches to find, and posts show the way through the open sand.
-
-Everyone playing together needs 0.13.2.
 
 ![The Summit at the Fins on the Red Canyon Trail](canyon_fins.jpg)
 
