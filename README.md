@@ -13,7 +13,7 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Mountain Trail:** 10 km from an alpine village to a barn on the pass, with twelve narrow paths for the bikes and parcels to deliver
 - **Smoother friends** on a wavering connection
 
-Everyone playing together needs 0.13.0.
+Everyone playing together needs 0.13.0 or newer. **0.13.1 fixes the missing ground and tree pictures of 0.13.0**, and on a controller A picks up a fallen bike.
 
 ![A camp in the snow at night](camp_night.jpg)
 ![On the Mountain Trail](mountain.jpg)
