@@ -4,6 +4,20 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.13.0
+
+- **Get out and walk:** look at the line, check how deep the mud is, and guide a friend with hand signals
+- **CB radio:** talk with the friends in your game, anywhere on the map
+- **Make camp:** a tent, a fire and seats for everyone, until the morning comes or the rain stops
+- **Two dirt bikes:** the light Caracal 450 and the big Tahr 700. Lean, slide, fall off and pick it up
+- **Mountain Trail:** 10 km from an alpine village to a barn on the pass, with twelve narrow paths for the bikes and parcels to deliver
+- **Smoother friends** on a wavering connection
+
+Everyone playing together needs 0.13.0.
+
+![A camp in the snow at night](camp_night.jpg)
+![On the Mountain Trail](mountain.jpg)
+
 ## New in 0.11.0
 
 - **Jobs on every trail:** carry crates and medicine, give somebody a lift, photograph the elephants, tow broken vehicles to help. 23 jobs, alone or together
@@ -11,8 +25,6 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Difficulty from 1 to 10** for every trail
 - **Traction boards, a jack and a kinetic rope** for when you are really stuck
 - **Coming next:** a page in the menu that shows what we are working on
-
-Everyone playing together needs 0.11.0, 0.11.1 or 0.11.2.
 
 New in 0.11.2: controllers that Windows shows as a plain "Gamepad" have their buttons in the right places, *Set up controller* teaches the game any other one, and the Controls page is easier to follow.
 
@@ -125,7 +137,7 @@ Windows may show the name "Godot Engine": that is the engine the game runs on. A
 | **Memory** | 8 GB | 16 GB |
 | **Graphics** | Intel UHD of a 12th or 13th generation Core i5, GTX 1050 or RX 560 | RTX 2060, RX 6600 or RTX 5050 Laptop |
 | **Graphics memory** | 2 GB (built-in graphics share the main memory) | 6 GB |
-| **Free disk space** | 2 GB | 2 GB, on an SSD |
+| **Free disk space** | 3 GB | 3 GB, on an SSD |
 | **Internet** | Only to play with friends | Stable broadband, above all for the host |
 
 Keyboard and mouse or a controller. Measured on an Intel UHD (Core i5-13420H) and an RTX 5050 Laptop, with one parked vehicle in daylight; driving, friends, rain and night take more. The other parts named are estimates.
@@ -149,15 +161,18 @@ Each one drives differently, and you can change its colour.
 | <img src="jerboa.jpg" alt="Jerboa" width="320"> | **Jerboa** | A light buggy with a belt instead of gears and very long, soft springs. The fastest over bumps. Petrol, 0.9 t |
 | <img src="kestrel.jpg" alt="Kestrel E4" width="320"> | **Kestrel E4** | An electric pickup with a motor at every wheel, full pull from standstill and hardly a sound. Rises on air springs; charges at the stations. 3.2 t |
 | <img src="bandit.jpg" alt="Bandit" width="320"> | **Bandit** | A short, open 4x4 without doors. Unhook its front roll bar on rocks and the wheels reach further. Petrol V6, 2.0 t |
+| <img src="caracal.jpg" alt="Caracal 450" width="320"> | **Caracal 450** | A light enduro bike that goes where nothing on four wheels fits, and throws you off if you ask too much. Petrol single, 114 kg |
+| <img src="tahr.jpg" alt="Tahr 700" width="320"> | **Tahr 700** | A travel bike with boxes on its sides. Steady at speed, heavy to pick up. Petrol twin, 232 kg |
 
 ## In the game
 
-- **Five trails:** the 15 km Red Canyon Trail, the 18 km Rainforest Trail, the 11 km Sigiriya Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
+- **Six trails:** the 10 km Mountain Trail, the 15 km Red Canyon Trail, the 18 km Rainforest Trail, the 11 km Sigiriya Trail, the 13 km Winter Trail and the 2.7 km Valley Trail, plus a training ground
 - **Checkpoints and fuel:** Continue takes you back to your last checkpoint. Fill up at the camps, or pour in the spare fuel you carry
 - **Day, night and weather:** fog, rain, thunderstorms and snow; wet and icy ground is slippery, and lights and wipers work by themselves
 - **Mud, water and dust** that stick to the vehicle and wash off in the river
 - **Gearbox:** automatic, manual, or manual with your own clutch
 - **Winch, boards, jack and kinetic rope:** pull yourself or a friend out, or roll them back onto their wheels
+- **On foot:** walk, check the depth, give hand signals and make camp
 - **Jobs and badges:** people along the trails need a hand, and the logbook remembers what you did
 
 | The frozen lake | Rain in the valley |
@@ -179,6 +194,8 @@ Everyone needs the same version, shown under the title.
 3. **Friends:** choose Drive with friends, then Join a game, and type the code.
 
 **With Discord:** if Discord is running while you host, open a chat, press the + beside the message box and choose to invite people to Low Gear. They press Join. They must have started the game once with Discord running. You can switch this off under Drive with friends.
+
+**CB radio:** hold D-pad up for half a second at the wheel, LB on foot, or Left Ctrl on a keyboard. The game opens the microphone only when you first use it. Mute a friend under Players in the menu, or switch the radio off under Sound if you talk on Discord.
 
 No router settings and no extra accounts are needed. Game codes go through Epic Online Services. On the same home network you don't need a code: the host appears in the list under Join a game. With a full game, the player with the best internet should host.
 
