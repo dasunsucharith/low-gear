@@ -4,6 +4,14 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 
 ![The Margay at the old temple on the Rainforest Trail](rainforest.jpg)
 
+## New in 0.13.2
+
+The **Red Canyon Trail** is cleaned up and rebuilt: nothing floats any more, the sandstone, sand and sky look far better, there are rock towers, balanced rocks and three more arches to find, and posts show the way through the open sand.
+
+Everyone playing together needs 0.13.2.
+
+![The Summit at the Fins on the Red Canyon Trail](canyon_fins.jpg)
+
 ## New in 0.13.0
 
 - **Get out and walk:** look at the line, check how deep the mud is, and guide a friend with hand signals
@@ -13,7 +21,7 @@ Off-road driving for Windows, alone or online with up to seven friends. Low rang
 - **Mountain Trail:** 10 km from an alpine village to a barn on the pass, with twelve narrow paths for the bikes and parcels to deliver
 - **Smoother friends** on a wavering connection
 
-Everyone playing together needs 0.13.0 or newer. **0.13.1 fixes the missing ground and tree pictures of 0.13.0**, and on a controller A picks up a fallen bike.
+On a controller A picks up a fallen bike (since 0.13.1).
 
 ![A camp in the snow at night](camp_night.jpg)
 ![On the Mountain Trail](mountain.jpg)
